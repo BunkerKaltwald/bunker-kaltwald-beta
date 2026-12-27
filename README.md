@@ -47,7 +47,7 @@ Unter dem Bunker liegt ein Keller mit Lager und Krankenstation, und der Strom ka
 **Infizierte:** Läufer, Kriecher, Spucker, Pirscher und Brecher, jeder mit eigener Art anzugreifen.
 **Bosse:** der Jäger, der Koloss und die Säurekönigin.
 
-Das Bild zeigt Figuren aus dem Zombie-Paket, das du im Launcher kostenlos dazunehmen kannst.
+Das Bild zeigt Figuren aus dem Zombie-Paket, das du während der Beta im Launcher ohne Aufpreis mittesten kannst.
 
 ## Was du noch wissen solltest
 

@@ -47,7 +47,7 @@ Below the bunker is a basement with a storeroom and an infirmary, and the power 
 **Infected:** runners, crawlers, spitters, stalkers and brutes, each with its own way of attacking.
 **Bosses:** the Hunter, the Colossus and the Acid Queen.
 
-The picture shows characters from the zombie pack, a free add-on you can pick in the launcher.
+The picture shows characters from the zombie pack, an add-on you can try at no extra cost during the beta. Pick it in the launcher.
 
 ## Good to know
 
