@@ -1,3 +1,5 @@
+**Deutsch** · [English](README.en.md)
+
 ![Bunker Kaltwald Beta](bilder/banner.jpg)
 
 # Bunker Kaltwald
@@ -63,10 +65,3 @@ Das Bild zeigt Figuren aus dem Zombie-Paket, das du im Launcher kostenlos dazune
 3. Gib deinen Tester-Code ein und klick auf **Installieren**. Updates kommen danach automatisch.
 
 Lade das Spiel nur von dieser Seite herunter. Fehler gefunden? Im Launcher unter **Einstellungen** kannst du einen Fehlerbericht speichern und an Shico schicken.
-
-<details>
-<summary><b>English</b></summary>
-
-Bunker Kaltwald is a 3D roguelike: hold a bunker in the forest against waves of infected, collect scrap, build up your defences and survive 30 waves. Four maps, solo or online co-op for up to four players, keyboard and mouse or controller, 20 languages. The beta runs on Windows and needs a tester code from Shico.
-
-</details>
